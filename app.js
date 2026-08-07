@@ -4,7 +4,7 @@ const places = {
     enTitle: "Cyclops Isle",
     region: "海上奇境",
     dialogue: "这是一座由独眼巨人居住的海岛。岛上有巨大的洞穴、牧场和陡峭的海岸。",
-    scene: { image: "public/scenes/cyclops-isle-wide.png", tone: "sea-tone" },
+    scene: { image: "public/optimized/cyclops-isle-wide.webp", tone: "sea-tone" },
     people: [{ name: "波吕斐摩斯", role: "独眼巨人 · 波塞冬之子", symbol: "◉", copy: "波吕斐摩斯只有一只眼睛，却拥有巨大的力量。他是海神波塞冬的儿子，住在洞穴中，以放牧为生。独眼巨人不建造城市，也不遵守普通人的法律。", tags: ["独眼", "巨人", "洞穴"] }],
   },
   aeolus: {
@@ -12,7 +12,7 @@ const places = {
     enTitle: "Aeolus Island",
     region: "海上奇境",
     dialogue: "这是风神埃俄罗斯掌管的岛屿。岛上聚集着不同方向的风，风向可以随时改变。",
-    scene: { image: "public/scenes/aeolus-isle-wide.png", tone: "sea-tone" },
+    scene: { image: "public/optimized/aeolus-isle-wide.webp", tone: "sea-tone" },
     people: [{ name: "埃俄罗斯", role: "风的掌管者", symbol: "⌁", copy: "埃俄罗斯是风的掌管者，也是一位居住在埃俄罗斯岛上的国王。他能控制顺风、逆风和风暴，还能把风装进皮袋。皮袋被打开后，里面的强风会同时冲出。", tags: ["风", "天气", "浮岛"] }],
   },
   laestrygonians: {
@@ -20,7 +20,7 @@ const places = {
     enTitle: "The Giant Coast",
     region: "海上奇境",
     dialogue: "这里是拉厄斯特律戈涅斯巨人居住的海岸。港口被高山包围，巨人可以从山上攻击靠岸的船只。",
-    scene: { image: "public/scenes/laestrygonians-coast-wide.png", tone: "rust-tone" },
+    scene: { image: "public/optimized/laestrygonians-coast-wide.webp", tone: "rust-tone" },
     people: [{ name: "安提法忒斯", role: "拉厄斯特律戈涅斯人首领", symbol: "◆", copy: "安提法忒斯统治着一群以人为食的巨人。他身材巨大，把外来者当成猎物。巨人们住在海岸附近的山地和洞穴中。", tags: ["巨人", "食人", "海岸"] }],
   },
   circe: {
@@ -28,7 +28,7 @@ const places = {
     enTitle: "Circe's Isle",
     region: "海上奇境",
     dialogue: "这座岛被森林覆盖，岛中央有喀耳刻的宫殿。岛上生长着许多具有魔力的药草。",
-    scene: { image: "public/scenes/circe-isle-wide.png", tone: "violet-tone" },
+    scene: { image: "public/optimized/circe-isle-wide.webp", tone: "violet-tone" },
     people: [{ name: "喀耳刻", role: "女巫 · 赫利俄斯之女", symbol: "✦", copy: "喀耳刻是太阳神赫利俄斯的女儿，也是一位精通药草、药剂和咒语的女巫。她能够把人变成猪、狼和狮子。", tags: ["变形", "药剂", "女巫"] }],
   },
   sirens: {
@@ -36,7 +36,7 @@ const places = {
     enTitle: "The Siren Sea",
     region: "海上奇境",
     dialogue: "这片海域附近有塞壬居住的岛屿。岛上遍布礁石，海面上经常传来歌声。",
-    scene: { image: "public/scenes/sirens-waters-wide.png", tone: "sea-tone" },
+    scene: { image: "public/optimized/sirens-waters-wide.webp", tone: "sea-tone" },
     people: [{ name: "塞壬", role: "以歌声诱惑航海者的怪物", symbol: "♫", copy: "塞壬拥有迷人的歌声，能够唱出听者最想知道、最想听见的内容。早期的希腊艺术把她们画成鸟身、女人头或带翅膀的女性。", tags: ["歌声", "诱惑", "鸟身"] }],
   },
   scylla: {
@@ -44,7 +44,7 @@ const places = {
     enTitle: "Scylla & Charybdis",
     region: "海上奇境",
     dialogue: "这里是一条狭窄的海峡，一边是悬崖上的多头海怪，另一边是不断吞吐海水的巨大漩涡。",
-    scene: { image: "public/scenes/scylla-strait-wide.png", tone: "storm-tone" },
+    scene: { image: "public/optimized/scylla-strait-wide.webp", tone: "storm-tone" },
     people: [
       { name: "斯库拉", role: "六头海怪", symbol: "≋", copy: "斯库拉住在悬崖洞穴里，拥有六条长颈和六个犬形头颅。她的下半身连接着蛇尾和犬身，会从悬崖上伸出头颅抓住经过的生物。", tags: ["六头", "海崖", "捕食"] },
       { name: "卡律布狄斯", role: "吞吐海水的漩涡", symbol: "◌", copy: "卡律布狄斯是海神波塞冬的女儿。她因为吞食土地和牲畜触怒宙斯，被变成了海上的巨大漩涡，会反复吸入海水，再把海水猛烈吐出。", tags: ["漩涡", "海水", "深渊"] },
@@ -55,7 +55,7 @@ const places = {
     enTitle: "The Sun God's Island",
     region: "海上奇境",
     dialogue: "这座岛上放养着太阳神赫利俄斯的神圣牛群。它们每天在岛上吃草，不能被伤害或捕杀。",
-    scene: { image: "public/scenes/helios-pasture-wide.png", tone: "sun-tone" },
+    scene: { image: "public/optimized/helios-pasture-wide.webp", tone: "sun-tone" },
     people: [{ name: "赫利俄斯", role: "太阳神 · 神圣牛群的主人", symbol: "☉", copy: "赫利俄斯是泰坦神许珀里翁和忒亚的儿子。他每天驾驶太阳车从天空经过，照亮大地，并守护着一群不会自然死亡、数量也不会减少的神圣牛羊。", tags: ["太阳", "神牛", "战车"] }],
   },
   calypso: {
@@ -63,7 +63,7 @@ const places = {
     enTitle: "Ogygia",
     region: "海上奇境",
     dialogue: "奥吉吉亚岛是一座远离大陆的神秘岛屿。岛上有森林、泉水、花园和喀吕普索居住的洞穴。",
-    scene: { image: "public/scenes/calypso-ogygia-wide.png", tone: "green-tone" },
+    scene: { image: "public/optimized/calypso-ogygia-wide.webp", tone: "green-tone" },
     people: [{ name: "卡吕普索", role: "神女 · 奥吉吉亚岛的主人", symbol: "◌", copy: "卡吕普索是海洋女神，也是巨人阿特拉斯的女儿。她居住在奥吉吉亚岛，精通歌唱、织布和魔法，能够用长生和安逸的生活挽留来到岛上的人。", tags: ["孤岛", "永生", "洞穴"] }],
   },
   phaeacia: {
@@ -71,7 +71,7 @@ const places = {
     enTitle: "Phaeacia",
     region: "海上奇境",
     dialogue: "斯刻里亚是斐阿刻斯人的王国。这里的人们擅长航海，拥有快速而神奇的船只。",
-    scene: { image: "public/scenes/phaeacia-wide.png", tone: "sea-tone" },
+    scene: { image: "public/optimized/phaeacia-wide.webp", tone: "sea-tone" },
     people: [{ name: "瑙西卡娅", role: "斐阿刻斯公主", symbol: "✧", copy: "瑙西卡娅是斐阿刻斯国王阿尔喀诺俄斯和王后阿瑞忒的女儿。她擅长织布，接受过王室教育，是斐阿刻斯王室的年轻公主。", tags: ["公主", "织布", "王室"] }],
   },
   lotus: {
@@ -79,7 +79,7 @@ const places = {
     enTitle: "The Lotus-Eaters",
     region: "海上奇境",
     dialogue: "这里生长着一种能让人忘记家乡的莲花。吃下莲花的人会失去离开的愿望，只想继续留在岛上。",
-    scene: { image: "public/scenes/lotus-eaters-wide.png", tone: "dream-tone" },
+    scene: { image: "public/optimized/lotus-eaters-wide.webp", tone: "dream-tone" },
     people: [{ name: "吃莲人", role: "食用忘忧莲的人们", symbol: "❋", copy: "吃莲人生活在莲花遍布的海岛上。他们不热衷战争和远行，只依靠莲花带来的平静生活。莲花会让人忘记过去、家乡和回去的理由。", tags: ["遗忘", "莲花", "岛民"] }],
   },
   olympus: {
@@ -87,7 +87,7 @@ const places = {
     enTitle: "Olympus",
     region: "神明界域",
     dialogue: "奥林匹斯是众神居住的神山。山上有神明的宫殿、祭坛和云海，宙斯的王座位于众神之中。",
-    scene: { image: "public/scenes/olympus-wide.png", tone: "olympus-tone" },
+    scene: { image: "public/optimized/olympus-wide.webp", tone: "olympus-tone" },
     people: [
       { name: "宙斯", role: "众神之王 · 雷霆之神", symbol: "ϟ", copy: "宙斯是克洛诺斯和瑞亚的儿子。他推翻了克洛诺斯，成为新的众神之王，掌管雷电、天空和众神之间的秩序。", tags: ["雷霆", "天空", "王座"] },
       { name: "雅典娜", role: "智慧与策略女神", symbol: "Δ", copy: "雅典娜从宙斯的头部诞生，出生时已经身披盔甲。她掌管智慧、策略、工艺和有计划的战争，猫头鹰、橄榄树、长矛和盾牌都是她的象征。", tags: ["智慧", "策略", "橄榄树"] },
@@ -100,7 +100,7 @@ const places = {
     enTitle: "Ithaca",
     region: "归乡之地",
     dialogue: "伊萨卡是一座位于海上的小岛王国。岛上有王宫、港口、山地和适合放牧的土地。",
-    scene: { image: "public/scenes/ithaca-wide.png", tone: "green-tone" },
+    scene: { image: "public/optimized/ithaca-wide.webp", tone: "green-tone" },
     people: [
       { name: "奥德修斯", role: "伊萨卡国王 · 计谋家", symbol: "◎", copy: "奥德修斯是伊萨卡国王，也是拉厄尔忒斯的儿子。他擅长伪装、演说、射箭和设计计谋，语言和耐心都是他的武器。", tags: ["谋略", "伪装", "射箭"] },
       { name: "佩涅洛佩", role: "伊萨卡王后 · 织布者", symbol: "✢", copy: "佩涅洛佩是伊卡里俄斯的女儿，也是伊萨卡王后。她擅长织布，曾用一件反复拆解和重织的布料拖延再婚。", tags: ["织布", "王后", "耐心"] },
@@ -112,7 +112,7 @@ const places = {
     enTitle: "Troy",
     region: "战争之城",
     dialogue: "特洛伊是一座拥有高墙和宫殿的古老城市。城中有王室、神庙、城门和宽阔的战车道路。",
-    scene: { image: "public/scenes/troy-wide.png", tone: "troy-tone" },
+    scene: { image: "public/optimized/troy-wide.webp", tone: "troy-tone" },
     people: [
       { name: "海伦", role: "斯巴达王后 · 宙斯之女", symbol: "◇", copy: "海伦是宙斯和勒达的女儿，也是斯巴达王后。她拥有极高的美貌，许多国王和英雄都曾向她求婚。", tags: ["美貌", "王后", "宙斯之女"] },
       { name: "阿喀琉斯", role: "希腊最强的英雄", symbol: "⚔", copy: "阿喀琉斯是英雄珀琉斯和海洋女神忒提斯的儿子。他从小接受战斗训练，拥有极强的速度和力量，身体几乎不会受伤，脚踵是致命弱点。", tags: ["英雄", "战士", "脚踵"] },
@@ -124,7 +124,7 @@ const places = {
     enTitle: "Sparta",
     region: "王室之地",
     dialogue: "斯巴达是一座崇尚武力和纪律的城邦。这里有王室宫殿、战士训练场和严格的军事生活。",
-    scene: { image: "public/scenes/sparta-wide.png", tone: "sparta-tone" },
+    scene: { image: "public/optimized/sparta-wide.webp", tone: "sparta-tone" },
     people: [
       { name: "墨涅拉俄斯", role: "斯巴达国王", symbol: "♜", copy: "墨涅拉俄斯是阿特柔斯的儿子，也是阿伽门农的兄弟。他继承了斯巴达王位，娶海伦为王后，与她共同统治斯巴达。", tags: ["国王", "王室", "斯巴达"] },
       { name: "海伦", role: "斯巴达王后 · 宙斯之女", symbol: "◇", copy: "海伦是斯巴达王室成员，也是宙斯和勒达的女儿。她拥有非凡的美貌和很高的王室地位，曾与墨涅拉俄斯共同生活在斯巴达王宫。", tags: ["王后", "美貌", "王室"] },
@@ -135,7 +135,7 @@ const places = {
     enTitle: "The Underworld",
     region: "世界的另一面",
     dialogue: "冥界是亡者居住的世界。这里有冥河、亡魂、审判之地和哈得斯的宫殿，入口由刻耳柏洛斯看守。",
-    scene: { image: "public/scenes/underworld-wide.png", tone: "underworld-tone" },
+    scene: { image: "public/optimized/underworld-wide.webp", tone: "underworld-tone" },
     people: [
       { name: "哈得斯", role: "冥界之王", symbol: "☾", copy: "哈得斯是克洛诺斯和瑞亚的儿子，也是宙斯和波塞冬的兄弟。众神分配世界时，他获得了地下世界，掌管亡者、冥河、地下财富和冥界秩序。", tags: ["死亡", "冥河", "地下财富"] },
       { name: "珀耳塞福涅", role: "冥后 · 春天女神", symbol: "◐", copy: "珀耳塞福涅是宙斯和得墨忒耳的女儿。她被带入冥界后吃下石榴籽，每年有一部分时间生活在地下世界，回到地面时春天开始。", tags: ["冥后", "石榴", "春天"] },
@@ -317,7 +317,11 @@ function polygonPoints(shape) {
 
 function ensureMapLoaded() {
   if (mapImage?.hasAttribute("src") || !mapImage?.dataset.src) return;
-  mapImage.src = mapImage.dataset.src;
+  const useMobileAsset = window.matchMedia?.("(max-width: 900px)")?.matches;
+  if ("fetchPriority" in mapImage) mapImage.fetchPriority = "high";
+  mapImage.src = useMobileAsset && mapImage.dataset.mobileSrc
+    ? mapImage.dataset.mobileSrc
+    : mapImage.dataset.src;
 }
 
 function enterGuide() {
@@ -348,9 +352,11 @@ function showHome() {
   document.body.classList.remove("location-open");
 }
 
-function loadImage(src) {
+function loadImage(src, fetchPriority = "auto") {
   return new Promise((resolve, reject) => {
     const image = new Image();
+    image.decoding = "async";
+    if ("fetchPriority" in image) image.fetchPriority = fetchPriority;
     image.onload = () => resolve(image);
     image.onerror = () => reject(new Error(`Unable to load ${src}`));
     image.src = src;
@@ -361,8 +367,8 @@ function getSceneAssets(placeId) {
   if (!sceneAssets.has(placeId)) {
     const place = places[placeId];
     sceneAssets.set(placeId, Promise.all([
-      loadImage(place.scene.image),
-      loadImage(`public/hitmaps/${placeId}.png`),
+      loadImage(place.scene.image, "high"),
+      loadImage(`public/hitmaps/${placeId}.png`, "low"),
     ]));
   }
   return sceneAssets.get(placeId);

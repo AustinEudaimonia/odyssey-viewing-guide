@@ -1020,7 +1020,7 @@ body.panel-open::after {
   max-height: calc(100% - 28px);
   aspect-ratio: 3 / 4;
   color: #3e2c1a;
-  background: url("public/character-scroll.png") center / 100% 100% no-repeat;
+  background: url("public/optimized/character-scroll.webp") center / 100% 100% no-repeat;
   box-shadow: 0 28px 70px rgba(0, 0, 0, 0.54);
   image-rendering: pixelated;
   clip-path: inset(48% 0 48% 0);
