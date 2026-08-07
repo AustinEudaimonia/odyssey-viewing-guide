@@ -1087,6 +1087,29 @@ body.panel-open::after {
   html,
   body { overflow: hidden; }
 
+  /* Fit the complete atlas to the currently visible landscape viewport.
+     Safari can expose a wider CSS viewport than the space left below its
+     browser controls; constraining the shell by dynamic height prevents the
+     wide artwork from being cropped at the top and bottom. */
+  .app-shell:not(.intro-mode) {
+    width: 100vw;
+    height: auto;
+    max-width: calc(100dvh * 2.16296);
+    max-height: 100dvh;
+    aspect-ratio: 1844 / 853;
+    margin-inline: auto;
+  }
+
+  .app-shell:not(.intro-mode) .atlas-layout,
+  .app-shell:not(.intro-mode) .map-column,
+  .app-shell:not(.intro-mode) .map-viewport,
+  .app-shell:not(.intro-mode) .map-stage,
+  .app-shell:not(.intro-mode) .location-view {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+  }
+
   .map-viewport { height: 100svh; min-height: 240px; }
   .location-view { height: min(46.2085vw, 100svh); min-height: 240px; }
 

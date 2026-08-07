@@ -306,6 +306,8 @@ const sceneState = {
   loadToken: 0,
 };
 
+let mapWarmImage = null;
+
 function polygonPoints(shape) {
   return shape
     .replace(/^polygon\(/, "")
@@ -317,11 +319,30 @@ function polygonPoints(shape) {
 
 function ensureMapLoaded() {
   if (mapImage?.hasAttribute("src") || !mapImage?.dataset.src) return;
-  const useMobileAsset = window.matchMedia?.("(max-width: 900px)")?.matches;
+  const useMobileAsset = window.matchMedia?.("(max-width: 1200px)")?.matches;
   if ("fetchPriority" in mapImage) mapImage.fetchPriority = "high";
   mapImage.src = useMobileAsset && mapImage.dataset.mobileSrc
     ? mapImage.dataset.mobileSrc
     : mapImage.dataset.src;
+}
+
+function warmMapAsset() {
+  if (mapImage?.hasAttribute("src") || mapWarmImage || !mapImage?.dataset.src) return;
+  const useMobileAsset = window.matchMedia?.("(max-width: 1200px)")?.matches;
+  const src = useMobileAsset && mapImage.dataset.mobileSrc
+    ? mapImage.dataset.mobileSrc
+    : mapImage.dataset.src;
+  mapWarmImage = new Image();
+  mapWarmImage.decoding = "async";
+  if ("fetchPriority" in mapWarmImage) mapWarmImage.fetchPriority = "low";
+  mapWarmImage.src = src;
+}
+
+function scheduleMapWarmup() {
+  const schedule = window.requestIdleCallback
+    ? (callback) => window.requestIdleCallback(callback, { timeout: 1800 })
+    : (callback) => window.setTimeout(callback, 900);
+  schedule(warmMapAsset);
 }
 
 function enterGuide() {
@@ -643,6 +664,13 @@ document.querySelector("#enterGuide").addEventListener("click", enterGuide);
 document.querySelector("#backToAtlas").addEventListener("click", showHome);
 document.querySelector("#closeCharacter").addEventListener("click", closeCharacter);
 document.querySelector("#closeCharacterButton").addEventListener("click", closeCharacter);
+
+const landingImage = document.querySelector(".landing-image");
+if (landingImage?.complete) {
+  scheduleMapWarmup();
+} else {
+  landingImage?.addEventListener("load", scheduleMapWarmup, { once: true });
+}
 
 document.addEventListener("keydown", (event) => {
   if (event.key !== "Escape") return;
