@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#142f4b" />
+    <meta
+      name="description"
+      content="奥德赛观影前神话图鉴：认识电影中的众神、怪物与神话地点。"
+    />
+    <title>Odyssey · Viewing Guide</title>
+    <link rel="stylesheet" href="styles.css?v=20260807-launch-review-v5" />
+  </head>
+  <body>
+    <main class="app-shell intro-mode" id="appShell">
+      <section class="landing-view" id="landingView" aria-label="Odyssey viewing guide">
+        <div class="landing-art">
+          <img
+            class="landing-image"
+            src="public/odyssey-intro-guide.png"
+            alt="Odyssey viewing guide: a moonlit sea, a Greek ship, and the mountains of Olympus"
+            decoding="async"
+            fetchpriority="high"
+          />
+          <button class="landing-enter" id="enterGuide" type="button" aria-label="Enter the viewing guide">
+            <span class="sr-only">Enter the guide</span>
+          </button>
+          <a
+            class="credit-mark landing-credit"
+            href="https://xhslink.cn/m/4Px26v5jKC4"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Produced by Austinsya, open Xiaohongshu profile"
+          >Produced by <span>Austinsya</span></a>
+        </div>
+      </section>
+
+      <header class="topbar">
+        <div class="brand-lockup">
+          <span class="brand-mark" aria-hidden="true">✦</span>
+          <div>
+            <p class="eyebrow">MYTHIC ATLAS / 01</p>
+            <h1>Odyssey</h1>
+          </div>
+        </div>
+        <div class="topbar-note">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Tap a point of myth to explore</span>
+        </div>
+      </header>
+
+      <section class="atlas-layout" aria-label="Interactive Odyssey atlas">
+        <div class="map-column">
+          <div class="map-toolbar">
+            <div>
+              <p class="eyebrow">THE HOMERIC WORLD</p>
+              <h2>Where the strange things live</h2>
+            </div>
+            <p class="map-help">Sea points open directly · lands open a character list</p>
+          </div>
+
+          <div class="map-viewport" id="mapViewport">
+            <div class="map-stage" id="mapStage">
+              <img
+                class="map-image"
+                data-src="public/odyssey-map-wide-v2.png"
+                alt="Pixel-art map showing the sea, Olympus, Troy, Ithaca, Sparta, and the Underworld"
+                decoding="async"
+              />
+              <div class="map-light" aria-hidden="true"></div>
+
+              <div class="hotspot-layer" aria-label="Map hotspots">
+                <button class="hotspot sea-hotspot" style="--x: 34%; --y: 19%" data-place="cyclops" aria-label="Explore Cyclops Isle">
+                  <span class="hotspot-pulse" aria-hidden="true"></span>
+                  <span class="sr-only">Cyclops Isle</span>
+                </button>
+                <button class="hotspot sea-hotspot" style="--x: 56%; --y: 19%" data-place="aeolus" aria-label="Explore Aeolus Island">
+                  <span class="hotspot-pulse" aria-hidden="true"></span>
+                  <span class="sr-only">Aeolus Island</span>
+                </button>
+                <button class="hotspot sea-hotspot" style="--x: 67.5%; --y: 19%" data-place="laestrygonians" aria-label="Explore the Laestrygonians">
+                  <span class="hotspot-pulse" aria-hidden="true"></span>
+                  <span class="sr-only">Laestrygonians</span>
+                </button>
+                <button class="hotspot sea-hotspot" style="--x: 29%; --y: 40%" data-place="circe" aria-label="Explore Circe's Isle">
+                  <span class="hotspot-pulse" aria-hidden="true"></span>
+                  <span class="sr-only">Circe's Isle</span>
+                </button>
+                <button class="hotspot sea-hotspot" style="--x: 44%; --y: 39%" data-place="sirens" aria-label="Explore the Sirens">
+                  <span class="hotspot-pulse" aria-hidden="true"></span>
+                  <span class="sr-only">The Sirens</span>
+                </button>
+                <button class="hotspot sea-hotspot" style="--x: 61%; --y: 40%" data-place="scylla" aria-label="Explore Scylla and Charybdis">
+                  <span class="hotspot-pulse" aria-hidden="true"></span>
+                  <span class="sr-only">Scylla and Charybdis</span>
+                </button>
+                <button class="hotspot sea-hotspot" style="--x: 37%; --y: 61%" data-place="helios" aria-label="Explore the Sun God's Island">
+                  <span class="hotspot-pulse" aria-hidden="true"></span>
+                  <span class="sr-only">The Sun God's Island</span>
+                </button>
+                <button class="hotspot sea-hotspot" style="--x: 49%; --y: 61%" data-place="calypso" aria-label="Explore Ogygia">
+                  <span class="hotspot-pulse" aria-hidden="true"></span>
+                  <span class="sr-only">Ogygia</span>
+                </button>
+                <button class="hotspot sea-hotspot" style="--x: 61%; --y: 62%" data-place="phaeacia" aria-label="Explore Phaeacia">
+                  <span class="hotspot-pulse" aria-hidden="true"></span>
+                  <span class="sr-only">Phaeacia</span>
+                </button>
+                <button class="hotspot sea-hotspot" style="--x: 51%; --y: 79%" data-place="lotus" aria-label="Explore the Lotus-Eaters">
+                  <span class="hotspot-pulse" aria-hidden="true"></span>
+                  <span class="sr-only">The Lotus-Eaters</span>
+                </button>
+
+                <button class="hotspot region-hotspot" style="--x: 15%; --y: 22%; --w: 24%; --h: 29%" data-place="olympus" aria-label="Open Olympus character list">
+                  <span class="region-frame" aria-hidden="true"></span>
+                  <span class="sr-only">Open Olympus</span>
+                </button>
+                <button class="hotspot region-hotspot" style="--x: 85%; --y: 21%; --w: 25%; --h: 27%" data-place="troy" aria-label="Open Troy character list">
+                  <span class="region-frame" aria-hidden="true"></span>
+                  <span class="sr-only">Open Troy</span>
+                </button>
+                <button class="hotspot region-hotspot" style="--x: 85%; --y: 48%; --w: 22%; --h: 24%" data-place="ithaca" aria-label="Open Ithaca character list">
+                  <span class="region-frame" aria-hidden="true"></span>
+                  <span class="sr-only">Open Ithaca</span>
+                </button>
+                <button class="hotspot region-hotspot" style="--x: 85%; --y: 81%; --w: 23%; --h: 22%" data-place="sparta" aria-label="Open Sparta character list">
+                  <span class="region-frame" aria-hidden="true"></span>
+                  <span class="sr-only">Open Sparta</span>
+                </button>
+                <button class="hotspot region-hotspot" style="--x: 15%; --y: 82%; --w: 25%; --h: 28%" data-place="underworld" aria-label="Open Underworld character list">
+                  <span class="region-frame" aria-hidden="true"></span>
+                  <span class="sr-only">Open Underworld</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-footer">
+            <div class="legend-item"><span class="legend-dot sea-dot" aria-hidden="true"></span><span>Sea encounter</span></div>
+            <div class="legend-item"><span class="legend-dot land-dot" aria-hidden="true"></span><span>Realm / city</span></div>
+            <div class="map-footer-tip"><span class="keycap">TAB</span> to move through the atlas</div>
+          </div>
+        </div>
+
+        <aside class="info-panel" id="infoPanel" aria-live="polite" aria-label="Atlas information panel">
+          <div class="panel-grain" aria-hidden="true"></div>
+          <div class="panel-content" id="panelContent"></div>
+        </aside>
+        <a
+          class="credit-mark atlas-credit"
+          href="https://xhslink.cn/m/4Px26v5jKC4"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Produced by Austinsya, open Xiaohongshu profile"
+        >Produced by <span>Austinsya</span></a>
+      </section>
+
+      <section class="location-view" id="locationView" hidden aria-label="Location view">
+        <canvas class="scene-canvas" id="sceneCanvas" aria-label="Pixel-art location scene"></canvas>
+        <div class="scene-shade" aria-hidden="true"></div>
+        <div class="location-content">
+          <nav class="location-nav" aria-label="Location navigation">
+            <button class="nav-action" id="backToAtlas" type="button">← <span>返回地图</span></button>
+            <p class="scene-breadcrumb" id="sceneBreadcrumb"></p>
+          </nav>
+          <div class="location-heading">
+            <p class="scene-kicker" id="sceneKicker"></p>
+            <h2 id="sceneTitle"></h2>
+          </div>
+          <div class="character-rail" id="characterRail" aria-label="Characters in this location"></div>
+          <div class="dialogue-box" id="dialogueBox">
+            <div class="dialogue-label">地点简介</div>
+            <p id="dialogueText"></p>
+            <span class="dialogue-caret" aria-hidden="true">▼</span>
+          </div>
+
+          <section class="character-modal" id="characterModal" aria-hidden="true" aria-label="Character detail">
+            <button class="modal-backdrop" id="closeCharacter" type="button" aria-label="关闭人物介绍"></button>
+            <article class="scroll-card" role="dialog" aria-modal="true" aria-labelledby="characterName">
+              <div class="scroll-roll scroll-roll-top" aria-hidden="true"></div>
+              <div class="scroll-content">
+                <button class="scroll-close" id="closeCharacterButton" type="button">×</button>
+                <h2 id="characterName"></h2>
+                <p class="scroll-kicker" id="characterRole"></p>
+                <div class="scroll-symbol" id="characterSymbol" aria-hidden="true"></div>
+                <p class="scroll-section-label">介绍</p>
+                <p class="scroll-copy" id="characterCopy"></p>
+                <div class="scroll-tags" id="characterTags"></div>
+              </div>
+              <div class="scroll-roll scroll-roll-bottom" aria-hidden="true"></div>
+            </article>
+          </section>
+        </div>
+      </section>
+    </main>
+    <script src="app.js?v=20260807-launch-review-v2"></script>
+  </body>
+</html>
